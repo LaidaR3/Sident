@@ -7,9 +7,9 @@ import { useLanguage } from "@/context/LanguageContext";
 import "./Hero.css";
 
 const backgrounds = [
-  "/images/img21.jpg",
   "/images/img1.jpg",
   "/images/img23.jpg",
+  "/images/img25.jpg",
 ];
 
 const translations = {
