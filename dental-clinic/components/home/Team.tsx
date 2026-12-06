@@ -27,13 +27,7 @@ const translations = {
         image: "/images/sinane.jpg",
         text: "Diagnostikim dhe trajtim kirurgjikal i semundjeve, demtimeve dhe anomalive te gojes, nofullave dhe regjionit te fytyres.",
       },
-      {
-        id: "enis-beka",
-        name: "Dr. Enis Beka",
-        role: "Kirurg Oral",
-        image: "/images/",
-        text: "Trajtime kirurgjikale orale, duke perfshire nxjerrjen e dhembeve, nderhyrjet ne indet orale dhe procedura te tjera kirurgjikale.",
-      },
+    
       {
         id: "arbereshe-pnishi",
         name: "Dr. Arbereshe Pnishi-Berisha",
@@ -67,13 +61,7 @@ const translations = {
         image: "/images/sinane.jpg",
         text: "Diagnosis and surgical treatment of diseases, injuries, and abnormalities affecting the mouth, jaws, and facial region.",
       },
-      {
-        id: "enis-beka",
-        name: "Dr. Enis Beka",
-        role: "Oral Surgeon",
-        image: "/images/img5.jpg",
-        text: "Oral surgical treatments, including tooth extractions, procedures involving oral tissues, and other surgical interventions.",
-      },
+ 
       {
         id: "arbereshe-pnishi",
         name: "Dr. Arbereshe Pnishi-Berisha",

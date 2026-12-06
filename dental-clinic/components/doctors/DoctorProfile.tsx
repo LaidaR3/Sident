@@ -37,28 +37,7 @@ const translations = {
           "Planifikim kirurgjik",
         ],
       },
-      {
-        id: "enis-beka",
-        name: "Dr. Enis Beka",
-        role: "Kirurg Oral",
-        image: "/images/",
-        description:
-          "Dr. Enis Beka ofron trajtime kirurgjikale orale me qasje profesionale, të sigurt dhe të përshtatur sipas nevojave të pacientit.",
-        focus:
-          "Përmes planifikimit të detajuar dhe teknikave bashkëkohore, ai synon procedura sa më të rehatshme dhe rikuperim të sigurt.",
-        stats: [
-          "10+ vite përvojë",
-          "Kirurgji orale",
-          "Ekstraksione",
-          "Trajtime kirurgjikale",
-        ],
-        specializations: [
-          "Kirurgji orale",
-          "Ekstraksione",
-          "Apikoektomi",
-          "Rikuperim i sigurt",
-        ],
-      },
+      
       {
         id: "arbereshe-pnishi",
         name: "Dr. Arbëreshë Pnishi - Berisha",
@@ -138,28 +117,7 @@ const translations = {
           "Surgical planning",
         ],
       },
-      {
-        id: "enis-beka",
-        name: "Dr. Enis Beka",
-        role: "Oral Surgeon",
-        image: "/images/",
-        description:
-          "Dr. Enis Beka provides oral surgical treatments through a professional, safe, and patient-centered approach.",
-        focus:
-          "Through detailed planning and modern techniques, he aims to provide comfortable procedures and a safe recovery.",
-        stats: [
-          "10+ years of experience",
-          "Oral surgery",
-          "Extractions",
-          "Surgical treatments",
-        ],
-        specializations: [
-          "Oral surgery",
-          "Extractions",
-          "Apicoectomy",
-          "Safe recovery",
-        ],
-      },
+      
       {
         id: "arbereshe-pnishi",
         name: "Dr. Arbëreshë Pnishi - Berisha",

@@ -1,0 +1,37 @@
+.innovation-slide-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s ease;
+}
+
+.innovation-slide-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s ease;
+}
+
+.innovation-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@media (max-width: 767px) {
+  .innovation-slide-left,
+  .innovation-slide-right {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .innovation-slide-left,
+  .innovation-slide-right {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

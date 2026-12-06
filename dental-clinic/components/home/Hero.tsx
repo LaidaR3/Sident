@@ -1,9 +1,16 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import "./Hero.css";
+
+const backgrounds = [
+  "/images/img21.jpg",
+  "/images/img1.jpg",
+  "/images/img23.jpg",
+];
 
 const translations = {
   sq: {
@@ -21,7 +28,6 @@ const translations = {
 
     appointment: "Cakto terminin",
     services: "Shiko shërbimet",
-    alt: "Trajtim dentar",
   },
 
   en: {
@@ -39,7 +45,6 @@ const translations = {
 
     appointment: "Book Appointment",
     services: "View Services",
-    alt: "Dental treatment",
   },
 };
 
@@ -47,26 +52,58 @@ export default function Hero() {
   const { language } = useLanguage();
   const t = translations[language];
 
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    const motion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    );
+
+    if (motion.matches) return;
+
+    const interval = setInterval(() => {
+      setActiveIndex(
+        (prev) => (prev + 1) % backgrounds.length
+      );
+    }, 6000);
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <section className="relative min-h-[100svh] overflow-hidden text-center text-white md:min-h-[100dvh]">
-      <div className="absolute inset-0 bg-black">
- <Image
-  src="/images/img1.jpg"
-  alt={t.alt}
-  fill
-  priority
-  sizes="100vw"
-  className="
-    object-cover
-    object-[40%_center]
-    sm:object-[52%_center]
-    md:object-center
-  "
-/>
-</div>
 
+      {/* Background slideshow */}
+      <div className="absolute inset-0 overflow-hidden bg-black">
+        {backgrounds.map((src, index) => (
+          <div
+            key={src}
+            className={`hero-background-slide ${
+              activeIndex === index ? "hero-background-active" : ""
+            }`}
+          >
+            <Image
+              src={src}
+              alt=""
+              fill
+              priority={index === 0}
+              loading={index === 0 ? undefined : "eager"}
+              sizes="100vw"
+              className="
+                object-cover
+                object-[40%_center]
+                sm:object-[52%_center]
+                md:object-center
+              "
+            />
+          </div>
+        ))}
+      </div>
+
+      {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/55 md:bg-black/65" />
 
+      {/* Gradient overlay */}
       <div
         className="
           absolute inset-0
@@ -80,6 +117,7 @@ export default function Hero() {
         "
       />
 
+      {/* Hero content */}
       <div
         className="
           relative z-10
@@ -142,6 +180,7 @@ export default function Hero() {
           </span>
         </h1>
 
+        {/* Services tags */}
         <div
           className="
             hero-fade-up
@@ -191,6 +230,7 @@ export default function Hero() {
           ))}
         </div>
 
+        {/* Buttons */}
         <div
           className="
             hero-fade-up
@@ -267,6 +307,7 @@ export default function Hero() {
         </div>
       </div>
 
+      {/* Scroll indicator */}
       <div className="absolute bottom-6 left-1/2 z-20 -translate-x-1/2 md:bottom-8">
         <div className="hero-scroll flex h-10 w-6 justify-center rounded-full border border-white/40 bg-black/10 backdrop-blur-sm">
           <div className="mt-2 h-1.5 w-1.5 rounded-full bg-white" />
